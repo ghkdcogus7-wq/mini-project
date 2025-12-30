@@ -1,0 +1,336 @@
+/* 메인 페이지 스타일 */
+#wrap {
+    width: 100%;
+}
+
+#header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    color: #fff;
+}
+
+#header .inner {
+    width: 100%;
+    margin: 0 auto;
+    padding: 30px 60px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    box-sizing: border-box;
+}
+
+#header .inner h1 {
+    margin-left: 112px;
+    width: 246px;
+}
+#header img {
+    margin-left: 112px;
+    margin-top: 45px;
+}
+
+#header h1 a {
+    display: block;
+}
+
+#header h1 a img {
+    display: block;
+    width: 246px;
+    height: auto;
+}
+
+#header .nav {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+#header .nav .gnb {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-top: -50px;
+}
+
+#header .nav .gnb a {
+    font-size: 20px;
+    font-weight: 700;
+    color: #fff;
+}
+
+#header .btn {
+    position: absolute;
+    display: flex;
+    top: -40px;
+    left: 1050px;
+}
+
+#header .btn a {
+    padding: 5px;
+    font-size: 20px;
+    color: #fff;
+}
+
+#visual {
+    position: relative;
+    width: 100%;
+    height: 960px;
+    overflow: hidden;
+    
+}
+#visual .main-banner .swiper-slide,
+#visual .main-banner img {
+    width: 100%;
+    height: 100%;
+}
+#visual .visual-txt {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #fff;
+    font-size: 70px;
+    font-weight: 700;
+    text-align: center;
+    z-index: 5;
+}
+#visual .main-banner::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.25);
+    z-index: 1;
+}
+.sec1 {
+}
+.sec1 .inner {
+    position: relative;
+}
+.sec1 h2 {
+    color: #000;
+    text-align: center;
+    font-family: 'Kim jung chul Myungjo';
+    font-size: 30px;
+    font-weight: 700;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+.sec1 p {
+    color: #000;
+    font-family: 'Kim jung chul Myungjo';
+    font-size: 25px;
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 40px;
+}
+.sec1 span {
+    position: absolute;
+    right: 0;
+    top: 80px;
+}
+.sec1 span a {
+    font-family: 'Kim jung chul Myungjo';
+    font-size: 16px;
+    font-weight: 700;
+    color: #000;
+}
+.sec1 .event-banner {
+    margin-top: -40px;
+}
+
+.sec1 .event-banner .swiper-slide {
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    border-radius: 30px;
+    background: transparent;
+}
+.sec1 .event-banner img {
+    width: 100%;
+    height: 521px;
+    border-radius: 30px;
+    display: block;
+    margin-bottom: 16px;
+    /* object-fit: cover; */
+}
+.sec1 .event-banner .swiper-slide:nth-child(1) {
+    margin-top: 80px;
+}
+.sec1 .event-banner .swiper-slide:nth-child(2) {
+    margin-top: 40px;
+}
+.sec1 .event-banner .swiper-slide:nth-child(3) {
+    margin-top: 80px;
+}
+.sec1 .event-banner .swiper-slide:nth-child(4) {
+    margin-top: 40px;
+}
+.sec1 .event-banner .swiper-slide:nth-child(5) {
+    margin-top: 80px;
+}
+.sec1 .event-banner .swiper-slide:nth-child(6) {
+    margin-top: 40px;
+}
+
+.sec1 .event-banner h3 {
+    position: absolute;
+    left: 24px;
+    bottom: 24px;
+
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.3;
+    z-index: 2;
+}
+.sec2 {
+    margin-top: 40px;
+    background: #fff;
+}
+.sec2 ul {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 24px;
+    opacity: 50;
+}
+.sec2 ul li {
+    position: relative;
+    width: 260px;
+    height: 600px;
+    overflow: hidden;
+    transition: width 0.5s, height 0.5s;
+}
+.sec2 ul li:hover {
+    width: 520px;
+
+}
+
+.sec2 ul li a::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    transition: 0.3s;
+}
+.sec2 ul li img {
+    width: 100%;
+    height: 100%;
+   display: block;
+    transition: transform 0.5s;
+}
+.sec2 ul li:hover a::after {
+    background: rgba(0, 0, 0, 0);
+}
+.sec2 ul li h3 {
+    position: absolute;
+    left: 24px;
+    bottom: 24px;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 700;
+    z-index: 2;
+    transition: transform 0.4s;
+}
+
+
+.sec2 ul li:hover img {
+    flex: 3;
+}
+.sec2 ul li:hover h3 {
+ flex: 3;}
+.sec3 {
+    margin-top: 40px;
+}
+.sec3 .inner {
+    margin: auto;
+}
+.sec3 h2 {
+    color: #000;
+    font-family: 'Kim jung chul Myungjo';
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    border-bottom: 3px solid #000;
+}
+
+.sec3 h2 strong {
+    color: #8e98a8;
+    font-family: 'Kim jung chul Myungjo';
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-transform: capitalize;
+}
+.sec3 .news-forum {
+}
+.sec3 .news-forum .swiper-wrapper {
+    align-items: stretch;
+}
+.sec3 .news-forum .swiper-wrapper .group {
+    display: flex;
+    gap: 40px;
+    background: #fff;
+}
+.sec3 article {
+    display: flex;
+    align-items: stretch;
+}
+.sec3 article img {
+    width: 512px;
+    height: 428px;
+    object-fit: cover;
+    display: block;
+}
+
+.sec3 article .txt-box {
+    padding: 40px 0;
+    display: flex;
+    text-align: left;
+    margin-left: 25px;
+}
+.sec3 article .txt-box span {
+    color: #000;
+    font-family: 'Kim jung chul Myungjo';
+    font-size: 25px;
+    font-weight: 700;
+    display: flex;
+    border: 2px solid #369443;
+    border-radius: 100%;
+    width: 100px;
+    height: 50px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    margin-bottom: 90px;
+}
+.sec3 article .txt-box h3 {
+    font-family: 'Kim jung chul Myungjo';
+    font-size: 20px;
+    font-weight: 700;
+    justify-content: left;
+    margin-bottom: 10px;
+}
+.sec3 article .txt-box p {
+    overflow: hidden;
+    color: #6b6b6b;
+
+    font-family: 'Kim jung chul Myungjo';
+    font-size: 17px;
+    font-weight: 400;
+}
+.sec3 article .more {
+    margin-top: auto;
+    font-size: 14px;
+    
+}
